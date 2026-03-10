@@ -1,0 +1,39 @@
+{
+  "name": "Claw Club #364",
+  "symbol": "CLAW",
+  "description": "Classic Red Lobster - A unique member of the Claw Club, living in the depths of the Solana ocean.",
+  "image": "https://ipfs.filebase.io/ipfs/c25118a1da6d51ba75d2c3e17790ad3b",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Classic"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Classic Red Lobster"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Genesis"
+    },
+    {
+      "trait_type": "Number",
+      "value": 364
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://ipfs.filebase.io/ipfs/c25118a1da6d51ba75d2c3e17790ad3b",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "CREATOR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}

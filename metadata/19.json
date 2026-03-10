@@ -1,0 +1,39 @@
+{
+  "name": "Claw Club #19",
+  "symbol": "CLAW",
+  "description": "Rainbow Lobster Legendary - A unique member of the Claw Club, living in the depths of the Solana ocean.",
+  "image": "https://ipfs.filebase.io/ipfs/50c8b265867e71d885bbea15c7ac3cc8",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rainbow Lobster Legendary"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Genesis"
+    },
+    {
+      "trait_type": "Number",
+      "value": 19
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://ipfs.filebase.io/ipfs/50c8b265867e71d885bbea15c7ac3cc8",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "CREATOR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}

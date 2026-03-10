@@ -1,0 +1,39 @@
+{
+  "name": "Claw Club #195",
+  "symbol": "CLAW",
+  "description": "Blue Crab Gangster - A unique member of the Claw Club, living in the depths of the Solana ocean.",
+  "image": "https://ipfs.filebase.io/ipfs/5f66268efd965aa8dcaba61b9c2f0187",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Gangster"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Blue Crab Gangster"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Genesis"
+    },
+    {
+      "trait_type": "Number",
+      "value": 195
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://ipfs.filebase.io/ipfs/5f66268efd965aa8dcaba61b9c2f0187",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "CREATOR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}

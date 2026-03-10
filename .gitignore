@@ -1,0 +1,35 @@
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Output (heavy files - don't commit)
+output_nfts/
+compressed_nfts/
+
+# Build artifacts
+target/
+dist/
+build/
+
+# Anchor
+.anchor/
+test-ledger/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tar.gz
+output_nfts/
+compressed_nfts/

@@ -1,0 +1,39 @@
+{
+  "name": "Claw Club #135",
+  "symbol": "CLAW",
+  "description": "Purple Lobster Luxury - A unique member of the Claw Club, living in the depths of the Solana ocean.",
+  "image": "https://ipfs.filebase.io/ipfs/cc90e2e900d051b5eefc6d90484d8e7f",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Luxury"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Purple Lobster Luxury"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Genesis"
+    },
+    {
+      "trait_type": "Number",
+      "value": 135
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://ipfs.filebase.io/ipfs/cc90e2e900d051b5eefc6d90484d8e7f",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "CREATOR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}
